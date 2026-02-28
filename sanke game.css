@@ -1,0 +1,166 @@
+* {
+    background-color: #FCD8AC;
+
+}
+
+/* From Uiverse.io by SelfMadeSystem */
+.outline {
+
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.rect {
+    stroke-dashoffset: 5;
+    stroke-dasharray: 0 0 10 40 10 40;
+    transition: 0.5s;
+    stroke: #F78B6A;
+}
+
+.nav {
+    margin-top: 30px;
+    margin-left: 35%;
+    position: relative;
+    width: 400px;
+    height: 60px;
+}
+
+.container:hover .outline .rect {
+    transition: 999999s;
+    /* Must specify these values here as something *different* just so that the transition works properly */
+    stroke-dashoffset: 1;
+    stroke-dasharray: 0;
+}
+
+.container {
+    position: absolute;
+    inset: 0;
+    background: transparent;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0.5em;
+}
+
+.btn {
+    padding: 1.5em 0.5em;
+    color: #F78B6A;
+    cursor: pointer;
+    transition: 0.1s;
+    font-size: 25px;
+    z-index: 1;
+}
+
+.btn:hover {
+    font-size: 35px;
+    color: #C64A38;
+}
+
+.btn:nth-child(1):hover~svg .rect {
+    stroke-dashoffset: 0;
+    stroke-dasharray: 0 2 8 73.3 8 10.7;
+}
+
+.btn:nth-child(2):hover~svg .rect {
+    stroke-dashoffset: 0;
+    stroke-dasharray: 0 12.6 9.5 49.3 9.5 31.6;
+}
+
+.btn:nth-child(3):hover~svg .rect {
+    stroke-dashoffset: 0;
+    stroke-dasharray: 0 24.5 8.5 27.5 8.5 55.5;
+}
+
+.btn:nth-child(4):hover~svg .rect {
+    stroke-dashoffset: 0;
+    stroke-dasharray: 0 34.7 6.9 10.2 6.9 76;
+}
+
+.btn:hover~.outline .rect {
+    stroke-dashoffset: 0;
+    stroke-dasharray: 0 0 10 40 10 40;
+    transition: 0.5s !important;
+}
+
+
+.grid {
+    width: 33%;
+    height: 280px;
+    margin-left: 437px;
+    background: transparent;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(10, 40px);
+    /* 50 columns */
+    grid-template-rows: repeat(10, 40px);
+    /* 50 rows */
+    gap: 2px;
+    /* space between boxes */
+
+}
+
+.box {
+    color: #F78B6A;
+    text-align: center;
+    align-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #FABB82;
+    border: 1px solid #333;
+
+}
+
+.box:hover {
+    font-size: 27px;
+    color: #C64A38;
+    background-color: #F78B6A;
+
+}
+
+#snake {
+    background: transparent;
+    margin-top: 240px;
+    margin-left: 650%;
+    z-index: 1;
+}
+
+#snake1 {
+    background: transparent;
+    margin-top: 180%;
+    margin-left: 50%;
+    z-index: 1;
+}
+
+#snake2 {
+    background: transparent;
+    margin-top: 350px;
+    margin-right: 222%;
+    z-index: 1;
+}
+
+#stair {
+    background: transparent;
+    margin-top: 140px;
+    position: relative;
+    right: 140px;
+    margin-left: 00%;
+    z-index: 1;
+}
+
+#stair2 {
+    background: transparent;
+    margin-top: 320px;
+    margin-right: 62%;
+    z-index: 1;
+
+}
+
+#stair:hover {
+    width: 205px;
+}
+
+#stair2:hover {
+    width: 205px;
+}
